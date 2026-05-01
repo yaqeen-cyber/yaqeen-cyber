@@ -22,5 +22,5 @@ Currently learning CompTIA Network+ to build a strong foundation in networking.
 
 ## Projects
 
-* Network Notes (Chapter 1) 📝
+* CompTIA Network+ Notes (Chapter 1) 📝
 
