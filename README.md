@@ -8,18 +8,19 @@ Currently learning CompTIA Network+ to build a strong foundation in networking.
 
 ## Focus
 
-* Networking fundamentals
-* CompTIA Network+
+* Networking fundamentals 🌐
+* CompTIA Network+ 📚
 
 ---
 
 ## Tools
 
-* GitHub
-* Packet Tracer
+* GitHub 💻
+* Packet Tracer 🔧
 
 ---
 
 ## Projects
 
-* Network Notes (Chapter 1)
+* Network Notes (Chapter 1) 📝
+
